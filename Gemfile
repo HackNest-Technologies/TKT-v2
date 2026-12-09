@@ -60,7 +60,7 @@ end
 group :test do
   # Use system testing [https://guides.rubyonrails.org/testing.html#system-testing]
   gem "capybara"
-  gem "cuprite", "~> 0.17"   # drives Chrome over CDP; no separate chromedriver to keep in sync
+  gem "cuprite", "~> 1.0"    # drives Chrome over CDP; no separate chromedriver to keep in sync
 end
 
 # --- TKT additions ---
